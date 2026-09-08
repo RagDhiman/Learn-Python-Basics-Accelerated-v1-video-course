@@ -1,0 +1,5 @@
+print(type(0))
+print(type(3))
+print(type(-4530))
+print(type(90000))
+print(type(-82))
